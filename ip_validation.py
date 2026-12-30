@@ -1,12 +1,12 @@
-ip_address = input(f"Please input your IP Address:")
-octetos = ip_address.split(".")
+ip_address = input("Please input your IP Address:")
+octets = ip_address.split(".")
 valid = True
 
-if len(octetos) == 4:
-    for octeto in octetos:
+if len(octets) == 4:
+    for octeto in octets:
         try:
             if int(octeto) < 0 or int(octeto) > 255:
-                print(f"Octet {octeto} is not valid (value should be between 0 and 255)")
+                print(f"Octet '{octeto}' is not valid (value should be between 0 and 255)")
                 valid = False
             elif len(octeto)>1 and octeto.startswith("0"):
                 print(f"Octet {octeto} is not valid two or three digits numbers cannot start with 0")
