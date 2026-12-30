@@ -9,7 +9,7 @@ if len(octets) == 4:
                 print(f"Octet '{octeto}' is not valid (value should be between 0 and 255)")
                 valid = False
             elif len(octeto)>1 and octeto.startswith("0"):
-                print(f"Octet {octeto} is not valid two or three digits numbers cannot start with 0")
+                print(f"Octet {octeto} is not valid , leading zeros is not allowed")
                 valid = False
         except ValueError:
             print(f"Octet '{octeto}' is not valid")
