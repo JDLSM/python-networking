@@ -6,7 +6,7 @@ while (i<=4 and valid == True):
     octet_value = input(f"Please input your {i} octet:")
     try:
         if int(octet_value) < 0 or int(octet_value) > 255:
-            print(f"Octet {int(octet_value)} is not valid (its value should be between 0 y 255)")
+            print(f"Octet {int(octet_value)} is not valid (value should be between 0 y 255)")
             valid = False
         else:
             ip_address.append(octet_value)
