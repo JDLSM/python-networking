@@ -1,18 +1,22 @@
 i=1
-valido = True
+valid = True
 ip_address = []
 
-while (i<=4 and valido == True):
-    valor_octeto = input(f"Ingrese el octeto numero {i}:")
-    if int(valor_octeto) < 0 or int(valor_octeto) > 255:
-        print(f"El octeto {int(valor_octeto)} no es valido (su valor debe estar entre 0 y 255)")
-        valido = False
-    else:
-        ip_address.append(valor_octeto)
-        i = i+1
+while (i<=4 and valid == True):
+    octet_value = input(f"Please input your {i} octet:")
+    try:
+        if int(octet_value) < 0 or int(octet_value) > 255:
+            print(f"Octet {int(octet_value)} is not valid (its value should be between 0 y 255)")
+            valid = False
+        else:
+            ip_address.append(octet_value)
+            i = i+1
+    except ValueError:
+        print("Value is not correct, should be a number between 0 and 255")
+        valid = False
 
-if valido == False:
-    print("Direccion IP ingresada es incorrecta")
+if valid == False:
+    print(f"The IP address you provided is not correct, the {i} octet is incorrect. It should be a number between 0 and 255.")
 else:
-    resultado = ".".join(ip_address)
-    print(f"{resultado}")
+    result = ".".join(ip_address)
+    print(f"The IP address you provided is: {result}")
