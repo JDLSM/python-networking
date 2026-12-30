@@ -8,6 +8,9 @@ while (i<=4 and valid == True):
         if int(octet_value) < 0 or int(octet_value) > 255:
             print(f"Octet {int(octet_value)} is not valid (value should be between 0 and 255)")
             valid = False
+        elif len(octet_value)>1 and octet_value.startswith("0"):
+            print(f"Octet {int(octet_value)} is not valid two digit number cannot start with 0")
+            valid = False
         else:
             ip_address.append(octet_value)
             i = i+1
