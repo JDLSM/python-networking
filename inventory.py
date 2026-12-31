@@ -1,9 +1,16 @@
 from ip_tools import is_valid_ip
 
+def filter_devices(devices, key, value):
+    result = []
+    for device in devices:
+        if device[key] == value:
+            result.append(device)
+    return result
+
 devices = [
     {"name": "fw-01", "ip" : "192.168.1.12", "model": "SRX300", "site" : "Montevideo"},
-    {"name": "fw-02", "ip" : "192.168.1.50", "model": "EX4100", "site" : "Montevideo"},
-    {"name": "sw-01", "ip" : "192.168.2.12.", "model": "SRX300", "site" : "Maldonado"},
+    {"name": "sw-01", "ip" : "192.168.1.50", "model": "EX4100", "site" : "Montevideo"},
+    {"name": "fw-02", "ip" : "192.168.2.12", "model": "SRX300", "site" : "Maldonado"},
     {"name": "sw-02", "ip" : "192.168.2.50", "model": "EX4100", "site" : "Maldonado"}
 ]
 
@@ -14,3 +21,14 @@ for device in devices:
         print(f"{device['name']}: invalid IP {device['ip']}")
 
 
+print("Montevideo devices:")
+montevideo_devices = filter_devices(devices, "site", "Montevideo")
+
+for device in montevideo_devices:
+    print(device['name'])
+
+print("SRX300 devices:")
+SRX300_devices = filter_devices(devices, "model", "SRX300")
+
+for device in SRX300_devices:
+    print(device['name'])
