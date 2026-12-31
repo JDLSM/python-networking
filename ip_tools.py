@@ -18,10 +18,10 @@ def is_valid_ip(ip):
             return False
     return True
     
-
-print(is_valid_ip("192.168.1.10"))   # True
-print(is_valid_ip("192.168.1.256"))  # False
-print(is_valid_ip("192.168.01.1"))   # False
-print(is_valid_ip("192.168.1"))      # False
-print(is_valid_ip("192.168.1."))     # False
-print(is_valid_ip("hola"))           # False
+if __name__ == "__main__":
+    print(is_valid_ip("192.168.1.10"))   # True
+    print(is_valid_ip("192.168.1.256"))  # False
+    print(is_valid_ip("192.168.01.1"))   # False
+    print(is_valid_ip("192.168.1"))      # False
+    print(is_valid_ip("192.168.1."))     # False
+    print(is_valid_ip("hola"))           # False
