@@ -28,7 +28,7 @@ for device in montevideo_devices:
     print(device['name'])
 
 print("SRX300 devices:")
-SRX300_devices = filter_devices(devices, "model", "SRX300")
+srx300_devices = filter_devices(devices, "model", "SRX300")
 
-for device in SRX300_devices:
+for device in srx300_devices:
     print(device['name'])
