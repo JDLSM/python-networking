@@ -1,6 +1,7 @@
 import json
 
 interfaces = []
+invalid = False
 
 try:
     with open("router.conf") as file:
@@ -16,6 +17,8 @@ try:
                 interfaces.append(interface)
 except FileNotFoundError:
     print("The file doesn't exist")
+    invalid = True
 
-with open("interfaces.json","w") as file:
-    json.dump(interfaces, file, indent=4)
+if not invalid:
+    with open("interfaces.json","w") as file:
+        json.dump(interfaces, file, indent=4)
