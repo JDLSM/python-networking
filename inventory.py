@@ -3,7 +3,7 @@ from ip_tools import is_valid_ip
 def filter_devices(devices, key, value):
     result = []
     for device in devices:
-        if device[key] == value:
+        if device[key].lower() == value.lower():
             result.append(device)
     return result
 
@@ -28,7 +28,7 @@ for device in montevideo_devices:
     print(device['name'])
 
 print("SRX300 devices:")
-srx300_devices = filter_devices(devices, "model", "SRX300")
+srx300_devices = filter_devices(devices, "model", "srx300")
 
 for device in srx300_devices:
     print(device['name'])
