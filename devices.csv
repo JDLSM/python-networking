@@ -1,0 +1,7 @@
+name,ip,model,site
+fw-01,192.168.1.12,SRX300,Montevideo
+sw-01,192.168.1.50,EX4100,Montevideo
+fw-02,192.168.2.12,SRX300,Maldonado
+sw-02,192.168.2.50,EX4100,Maldonado
+sw-36,192.168.15.32,EX2300,Mariscala
+fw-03,192.168.3.300,SRX300,Salto
