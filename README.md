@@ -11,7 +11,7 @@ Small Python scripts I wrote to learn network automation, working with IP addres
 - `ip_info.py`: Given an IP address, asks stat.ripe.net and shows Prefix and ASN information.
 - `bulk_ip_info.py`: Works like ip_info.py, but with a list of IP addresses.
 - `github_limit.py`: Shows limit and remaining API queries, needs variable GITHUB_TOKEN.
-- 'practice/': Folder with old Python scripts for practice.
+- `practice/`: Folder with old Python scripts for practice.
 
 ## Install
 ```bash
@@ -25,7 +25,7 @@ pip install -r requirements.txt
 ## How to run
 
 ```bash
-python3 ...
+python3 read_junos.py
 ```
 
 Output:
