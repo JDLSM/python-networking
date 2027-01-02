@@ -19,7 +19,7 @@ else:
             print(f"Limit: {result['resources']['core']['limit']}")
             print(f"Remaining: {result['resources']['core']['remaining']}")
         else:
-            print(f"GitHUB API returned an error: {response.status_code}")
+            print(f"GitHub API returned an error: {response.status_code}")
 
     except requests.exceptions.RequestException:
         print("API could not be reached.")
